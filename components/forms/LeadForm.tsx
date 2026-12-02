@@ -63,7 +63,7 @@ export default function LeadForm() {
         >
           <span className="gold-shimmer">Plan My Varanasi Trip</span>
         </motion.h2>
-        <p className="text-xs sm:text-sm md:text-base text-[#C4BDB0]">Fill this in and we will call you on WhatsApp. No cost, no obligation.</p>
+        <p className="text-xs sm:text-sm md:text-base text-[var(--text-secondary)]">Fill this in and we will call you on WhatsApp. No cost, no obligation.</p>
       </div>
 
       {/* Form */}

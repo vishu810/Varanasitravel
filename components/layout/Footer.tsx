@@ -48,7 +48,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <motion.div variants={itemVariants}>
-            <h4 className="font-display font-bold text-white mb-4">Explore</h4>
+            <h4 className="font-display font-bold text-[var(--text-primary)] mb-4">Explore</h4>
             <ul className="space-y-2">
               {[
                 { label: 'Experiences', href: '/experiences' },
@@ -70,7 +70,7 @@ export default function Footer() {
 
           {/* Company */}
           <motion.div variants={itemVariants}>
-            <h4 className="font-display font-bold text-white mb-4">Company</h4>
+            <h4 className="font-display font-bold text-[var(--text-primary)] mb-4">Company</h4>
             <ul className="space-y-2">
               {[
                 { label: 'About Us', href: '/about' },
@@ -90,20 +90,20 @@ export default function Footer() {
 
           {/* Contact */}
           <motion.div variants={itemVariants}>
-            <h4 className="font-display font-bold text-white mb-4">Connect With Us</h4>
+            <h4 className="font-display font-bold text-[var(--text-primary)] mb-4">Connect With Us</h4>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2">
                 <span className="text-xl">📱</span>
                 <div>
-                  <p className="text-[#C4BDB0]">WhatsApp</p>
-                  <a href={`https://wa.me/${WHATSAPP_NUMBER}`} className="text-[#FBBF24] font-semibold hover:underline">{WHATSAPP_DISPLAY}</a>
+                  <p className="text-[var(--text-secondary)]">WhatsApp</p>
+                  <a href={`https://wa.me/${WHATSAPP_NUMBER}`} className="text-[#B45309] font-semibold hover:underline">{WHATSAPP_DISPLAY}</a>
                 </div>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-xl">✉️</span>
                 <div>
-                  <p className="text-[#C4BDB0]">Email</p>
-                  <p className="text-[#FBBF24] font-semibold">info@varunaassi.com</p>
+                  <p className="text-[var(--text-secondary)]">Email</p>
+                  <p className="text-[#B45309] font-semibold">info@varunaassi.com</p>
                 </div>
               </li>
               <li className="flex items-start gap-2">
@@ -128,14 +128,14 @@ export default function Footer() {
           transition={{ delay: 0.4, duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <p className="text-sm text-[#C4BDB0] text-center md:text-left">
+          <p className="text-sm text-[var(--text-secondary)] text-center md:text-left">
             © {currentYear} Varunaassi. All rights reserved.
           </p>
         </motion.div>
 
         {/* Trust Statement */}
         <motion.div
-          className="mt-8 p-4 rounded-lg bg-white/5 border border-white/10 text-center text-xs text-[#C4BDB0]"
+          className="mt-8 p-4 rounded-lg bg-white/5 border border-white/10 text-center text-xs text-[var(--text-secondary)]"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}

@@ -76,7 +76,7 @@ export default function PackageCards() {
               variants={itemVariants}
             >
               {/* Card */}
-              <div className="glass-card p-8 h-full hover:bg-[rgba(248,230,209,0.45)] transition overflow-hidden">
+              <div className="glass-card p-8 h-full hover:bg-white/10 transition overflow-hidden">
                 {/* Gradient Background Effect */}
                 <div className="absolute inset-0 bg-gradient-to-br from-[#D97706]/5 to-transparent opacity-0 group-hover:opacity-100 transition duration-500" />
 

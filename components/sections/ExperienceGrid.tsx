@@ -97,7 +97,7 @@ export default function ExperienceGrid() {
                   </div>
 
                   {/* Description */}
-                  <p className="text-[#C4BDB0] mb-4 md:mb-6 text-xs sm:text-sm md:text-sm leading-relaxed">
+                  <p className="text-[var(--text-secondary)] mb-4 md:mb-6 text-xs sm:text-sm md:text-sm leading-relaxed">
                     {exp.description}
                   </p>
 

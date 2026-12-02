@@ -122,7 +122,7 @@ export default function PlacesWeKnow() {
               </div>
               <div className="p-4">
                 <h3 className="font-display text-lg font-bold mb-2">{place.name}</h3>
-                <p className="text-[#C4BDB0] text-sm leading-relaxed">{place.description}</p>
+                <p className="text-[var(--text-secondary)] text-sm leading-relaxed">{place.description}</p>
               </div>
             </motion.div>
           ))}
