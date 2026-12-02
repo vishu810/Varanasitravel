@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { blogPosts } from '@/lib/blog'
 
 export const metadata: Metadata = {
   title: 'Varanasi Travel Guide: Spiritual Sights, Food & Culture | Varunaassi',
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/blog' },
 }
 
-const posts = [
+const guidePosts = [
   {
     category: 'Spiritual & Culture',
     title: 'The Spiritual Heart of India: Top Places to Visit in Varanasi',
@@ -32,6 +33,11 @@ const posts = [
     excerpt: 'Find out the optimal time to plan your trip. Learn what to expect during winter, summer heat, monsoon, and Dev Deepawali.',
     href: '/blog/best-time-to-visit-varanasi',
   },
+]
+
+const posts = [
+  ...guidePosts,
+  ...blogPosts.map(({ category, title, excerpt, slug }) => ({ category, title, excerpt, href: `/blog/${slug}` })),
 ]
 
 const faqs = [

@@ -1,0 +1,80 @@
+import { heading, list, paragraph, type BlogPost } from '@/lib/blog/blocks'
+
+export const dashashwamedhGhatPost: BlogPost = {
+  slug: 'dashashwamedh-ghat-varanasi',
+  category: 'Ghats & Culture',
+  title: 'Dashashwamedh Ghat: Where Else Can You Feel the Heartbeat of Varanasi?',
+  excerpt: 'The legend behind Dashashwamedh Ghat, the evening Ganga Aarti, morning visits, and how to watch respectfully from the steps or a boat.',
+  description: 'Discover Dashashwamedh Ghat in Varanasi: its legend, the evening Ganga Aarti, morning rituals, boat viewing and tips for a respectful visit.',
+  blocks: [
+    paragraph('Have you ever stood by a river and felt that the place around you was telling a story? What if that story was told in the sound of temple bells, the flicker of lamps, the old stories and the prayers carried on the water?'),
+    paragraph('Welcome to Dashashwamedh Ghat, one of the major river ghats of Varanasi. It sits right on the Ganga, next to the Kashi Vishwanath Temple, and it is one of the most prominent ghats in the city. The evening Ganga Aarti is of course the main draw for devotees and tourists, but is that really the only reason to go?'),
+    paragraph('Let’s look at this remarkable ghat through the questions that make it so interesting.'),
+
+    heading('What makes Dashashwamedh Ghat so special?'),
+    paragraph('It is the place where the Ganga is quite wide and the water is very clear. It is also one of the best places in the city to see the Ganga flowing. You can see the current, and the water is clear enough to see right down to the bottom. It is a very special place.'),
+    paragraph('Is it the river? Is it the rituals? Is it the people who come here?'),
+    paragraph('Perhaps it is the way all these elements combine that makes it so appealing. During the day pilgrims are out praying, taking their ritual dips and performing rites for their ancestors. The boats are moored along the waterfront, giving a very different vantage point on the ghats and the skyline of Varanasi. By night the Ganga Aarti is the focal point.'),
+    paragraph('Rather than treating the ghat as something to tick off your list, why not take some time to look at it? Look at the river, look at the way devotees move about, and listen to it all before you even think about pulling out your camera.'),
+    paragraph('Could slowing down be the best way to understand a place that is in a state of perpetual motion?'),
+
+    heading('How did Dashashwamedh Ghat get its name?'),
+    paragraph('The explanation is fairly straightforward. The ghat is named after the Dashashwamedh Yajna (the yajna of ten horses), which is said to have been performed by King Sagara on the banks of the Ganges.'),
+    paragraph('What does the name “Dashashwamedh” tell us about the ghat’s sacred status?'),
+    paragraph('The name is traditionally explained in three parts: dash (ten), ashwa (horse) and medh (sacrifice). One traditional account says Lord Brahma performed a sacrifice of ten horses here to welcome Lord Shiva into Kashi. This is the religious explanation associated with the place, not a historically verified fact.'),
+    paragraph('Does that legend change the way you see the riverfront? For many people it is the stories that give the riverfront its significance, the stories that make a flight of steps by a river feel spiritually meaningful.'),
+
+    heading('Why is the evening Ganga Aarti so famous?'),
+    paragraph('It is the most popular aarti of all, and it is performed every evening on the ghat itself.'),
+    paragraph('What happens when fire, music, movement and devotion are all present by the Ganga?'),
+    paragraph('Every evening the priests perform a ritual with large lamps, incense, flowers, chanting, bells and conch shells. It is a ceremony to the sacred river, and the reflection of the flames in the water is one of the most iconic images of Varanasi.'),
+    paragraph('But would you only ever experience it through your phone screen?'),
+    paragraph('Try putting your camera away for part of the ceremony. Observe the changing light, follow the rhythm of the bells and allow yourself a few moments of undivided attention.'),
+    paragraph('You do not need to share the religious views of the people around you in order to watch respectfully. Could simply being there make it a more meaningful experience?'),
+
+    heading('Should you watch the aarti from the steps or from a boat?'),
+    paragraph('Would you rather be close to the gathering on the riverbank, or see it from the water?'),
+    paragraph('The steps are perfect if you want the atmosphere shared with other visitors. A boat is ideal if you want a broader view of the illuminated riverfront.'),
+    paragraph('If you take a boat, agree on the price, the length of the trip, the boarding point and whether the boat will stay in place for the ceremony, all before paying. Ask for a life jacket, avoid boats that are obviously overcrowded, and follow the local safety instructions.'),
+    paragraph('For either option, allow plenty of time rather than arriving at the last minute. Check the local evening schedule rather than relying on a fixed time from an old travel blog.'),
+    paragraph('Wouldn’t you rather settle in than spend the first few minutes searching for a view?'),
+
+    heading('Is Dashashwamedh Ghat worth visiting in the morning?'),
+    paragraph('Yes. It is a very popular spot in the morning, and you can get a good view of the Ganges from the steps. There is plenty of activity, with people coming to bathe and to offer prayers. The ghat is very much alive in the morning.'),
+    paragraph('If the evening ceremony gets all the attention, why come back during the day?'),
+    paragraph('The ghat’s importance goes well beyond the Aarti. During the day there are bathing rituals, prayers and ceremonies. There are also morning boat rides, which let you see the ghats and the city skyline from the river.'),
+    paragraph('Consider making two visits: one in the morning and one in the evening. Do not expect the same thing twice; look for the differences.'),
+    paragraph('How does the changing light affect the river? What do you notice when there is no major ceremony drawing your eye? What details would you otherwise miss?'),
+
+    heading('How is the ghat connected to the Kashi Vishwanath Temple?'),
+    paragraph('Could a visit to Dashashwamedh Ghat be part of a wider spiritual journey?'),
+    paragraph('The ghat is right next to the Kashi Vishwanath Temple, which is one of the reasons it is so significant for pilgrims. Many pilgrims bathe in the Ganga here before going to the temple to offer their prayers.'),
+    paragraph('If you are planning to visit both, check the temple’s current entry requirements, security restrictions and arrangements first. Allow plenty of time for walking, queues and the detours that often become the part you remember most.'),
+    paragraph('Why rush between two major places when the walk can be part of the experience?'),
+
+    heading('What is the best way to plan your visit?'),
+    paragraph('Should you arrive with a full itinerary, or are you prepared to leave space for serendipity?'),
+    paragraph('A simple plan can help:'),
+    list([
+      'Think about what you are after: aarti, photography, prayer, or a quiet look at the river?',
+      'Check the local conditions: weather, river levels, boat availability and any access restrictions.',
+      'Wear sensible footwear with good grip, and take care on the wet steps.',
+      'Travel light. Keep valuables safe and bring only what you need.',
+      'Do not overplan. Allow time to sit and observe, and to explore the lanes around you at your own pace.',
+    ]),
+    paragraph('For major festivals you need to be particularly careful. Dev Deepawali, Kartik Purnima and Ganga Dussehra all draw huge gatherings, and the riverfront is full of lamps.'),
+    paragraph('Would you prefer that festive intensity, or would a quieter visit suit you better?'),
+
+    heading('How can you be a respectful visitor?'),
+    paragraph('When a place is both a pilgrimage site and a home for local people, how should you behave?'),
+    paragraph('Start by remembering that someone else’s prayer is not a photographic opportunity.'),
+    paragraph('Dress appropriately, do not block the path, and always ask permission before taking close-up photos of people. Follow the instructions for ceremonies, and do not interrupt a ceremony to get a better shot.'),
+    paragraph('Keep litter out of the river and use the designated disposal points. If someone offers you a ritual, a service or a boat ride, be clear about the cost before you accept.'),
+    paragraph('Above all, be observant. Isn’t respect the easiest way to be a better traveller?'),
+
+    heading('What will you remember most about Dashashwamedh Ghat?'),
+    paragraph('Will it be the lamps moving against the evening sky? The sound of the bells? A quiet moment watching the boats pass on the river?'),
+    paragraph('Dashashwamedh Ghat offers no single experience that every visitor must have. You may come for its famous Aarti, its sacred associations, or its place in the daily life of Varanasi, and discover that an unexpected moment stays with you longest.'),
+    paragraph('So when you visit, will you only look for the perfect photograph, or will you take the time to truly notice where you are?'),
+  ],
+}

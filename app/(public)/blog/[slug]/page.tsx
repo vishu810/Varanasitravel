@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import BlogArticle from '@/components/blog/BlogArticle'
+import { getBlogPost } from '@/lib/blog'
 
 const faqs = [
   ['What is the optimal time to go to Varanasi?', 'November through February is usually the best period to visit. The weather is cooler than in summer, making it easier to explore the ghats and temples on foot.'],
@@ -16,6 +18,15 @@ const faqs = [
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
+  const post = getBlogPost(slug)
+  if (post) {
+    return {
+      title: `${post.title} | Varunaassi`,
+      description: post.description,
+      alternates: { canonical: `/blog/${post.slug}` },
+      openGraph: { title: post.title, description: post.description, type: 'article' },
+    }
+  }
   const titles: Record<string, string> = {
     'varanasi-travel-guide': 'The Spiritual Heart of India: Top Places to Visit in Varanasi',
     '2-days-in-varanasi-itinerary': '2 Days in Varanasi: A First-Time Visitor’s Itinerary',
@@ -33,6 +44,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
+  const post = getBlogPost(slug)
+  if (post) return <BlogArticle post={post} />
   const titles: Record<string, string> = {
     'varanasi-travel-guide': 'The Spiritual Heart of India: Top Places to Visit in Varanasi',
     '2-days-in-varanasi-itinerary': '2 Days in Varanasi: A First-Time Visitor’s Itinerary',
