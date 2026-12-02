@@ -85,7 +85,7 @@ export default function Testimonials() {
           {testimonials.map((testimonial, i) => (
             <motion.div
               key={i}
-              className="glass-card p-8 hover:bg-[rgba(248,230,209,0.45)] transition flex flex-col h-full group"
+              className="glass-card p-8 hover:bg-white/10 transition flex flex-col h-full group"
               variants={itemVariants}
             >
               {/* stars removed */}

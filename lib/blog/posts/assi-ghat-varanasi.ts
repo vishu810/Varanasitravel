@@ -1,0 +1,91 @@
+import { heading, list, paragraph, type BlogPost } from '@/lib/blog/blocks'
+
+export const assiGhatPost: BlogPost = {
+  slug: 'assi-ghat-varanasi',
+  category: 'Ghats & Culture',
+  title: 'Assi Ghat: Could This Be Your Favourite Place to Slow Down in Varanasi?',
+  excerpt: 'Why Assi Ghat is the best place to slow down in Varanasi: sunrise programmes, boat rides, the evening Aarti, cafés and a calmer riverfront.',
+  description: 'Plan a visit to Assi Ghat in Varanasi: Subah-e-Banaras at sunrise, the evening Aarti, boat rides, cafés and tips for a relaxed, respectful visit.',
+  blocks: [
+    paragraph('You could argue that Assi Ghat is the most quintessential place to slow down in Varanasi. It is where the river is at its most peaceful and the crowds are at their most minimal. It is a place where you can simply sit and enjoy the stillness of the Ganges.'),
+    paragraph('Have you ever been somewhere hoping to see everything, only to find that your favourite part was just sitting still? Could a quiet moment watching a river be more memorable than a full itinerary?'),
+    paragraph('At Assi Ghat, that is definitely worth exploring. It sits at the southern end of the main riverfront and gives you the chance to watch the Ganga, get into the local scene and take things a little more slowly.'),
+    paragraph('But what actually makes Assi Ghat special? Should you be there before dawn, go on a boat ride, or simply stay for the evening prayers? Can a place with such a strong cultural pulse also be a place where you can stop and just be?'),
+
+    heading('What makes Assi Ghat more than just a riverside stop?'),
+    paragraph('Would you describe your ideal holiday as spiritual, cultural or simply relaxing? At Assi Ghat you do not have to pick just one.'),
+    paragraph('The ghat is where religious rituals take place, music is played, yoga is practised, and the everyday social life of the area unfolds. There are cafés, ashrams and guest houses around it, and it is close to Banaras Hindu University, which brings in students, scholars and travellers. It is both a sacred place and a place of real social life.'),
+    paragraph('Why not arrive without an ambitious checklist? Find a good place to sit, and spend some time noticing what is going on around you.'),
+    paragraph('Could the simplest introduction to Varanasi be watching the city go about its day?'),
+
+    heading('Why is it called Assi Ghat?'),
+    paragraph('Have you ever wondered what stories lie behind the names of the ghats in Varanasi?'),
+    paragraph('Assi Ghat is the confluence of the Assi and the Ganga. It is also associated with a Hindu legend in which, after the demons Shumbha and Nishumbha were vanquished, Goddess Durga is said to have cast her sword here. These are the stories and legends of the site, not documented history.'),
+    paragraph('Does knowing the mythology of a place change how you experience it? You do not have to take the stories literally to appreciate the meaning they hold for devotees.'),
+    paragraph('Perhaps those traditions lead to a different question: how many generations have stood by this river and found the view to be something holy?'),
+
+    heading('Why should you visit Assi Ghat before sunrise?'),
+    paragraph('Would you set an alarm early for an experience of river views, devotional practice and music?'),
+    paragraph('Assi Ghat is famous for Subah-e-Banaras, a daily early-morning programme that brings together the Ganga Aarti, Vedic rituals, Indian classical music and yoga. It begins before sunrise and continues through the morning.'),
+    paragraph('Rather than simply watching it as a performance, take the time to experience the different elements. Listen to the chants, be respectful of the ceremony, and notice how the light changes as the day brightens and the riverfront comes to life.'),
+    paragraph('Check the local programme before you arrive, as sunrise times change through the year.'),
+    paragraph('And once you are there, could you resist checking your phone for a few minutes?'),
+
+    heading('Can you enjoy Assi Ghat without joining in a ritual?'),
+    paragraph('What if you are interested in the atmosphere but do not want to take part in the religious side of things?'),
+    paragraph('You can treat it as a respectful observation. There is no obligation to produce a spiritual response or to turn every moment into a personal revelation.'),
+    paragraph('Watch from an appropriate distance, do not obstruct worshippers, and follow any instructions for organised activities. If you are unsure whether you are allowed to take part in something, ask first.'),
+    paragraph('Your most memorable moment might be a conversation, a passage of music, or a few quiet minutes by the water. Isn’t that reason enough to go?'),
+
+    heading('Would a boat ride give you a different perspective?'),
+    paragraph('How would the riverfront look when you are no longer standing on the steps?'),
+    paragraph('A boat ride offers a different way to experience the relationship between the river, the ghats and the buildings behind them. If river conditions and local arrangements allow it, a boat ride is worth considering as part of your visit.'),
+    paragraph('Before boarding, ask a few practical questions:'),
+    list([
+      'What is the total price? Is it per person or for the whole boat?',
+      'How long will the ride last?',
+      'Where will it start and where will it finish?',
+      'Is a suitable life jacket available for every passenger?',
+      'Are the current river and weather conditions safe?',
+    ]),
+    paragraph('Avoid overcrowded boats and stick to local safety rules. Wouldn’t a clearly agreed plan make it easier to relax and enjoy the view?'),
+
+    heading('Is Assi Ghat worth visiting in the evening too?'),
+    paragraph('Yes. It is a great place to visit in the evening. The ghat is quieter, the air is more pleasant, and there is a real sense of calm.'),
+    paragraph('If you have already seen the sunrise, should you come back later?'),
+    paragraph('Assi Ghat also has an evening Ganga Aarti. The city’s official visitor guide describes it as a more peaceful alternative to the Aarti at Dashashwamedh Ghat, although the atmosphere and crowd levels will vary.'),
+    paragraph('Rather than expecting silence, come prepared to be part of the space. A relaxed visit does not have to be a quiet one.'),
+    paragraph('Arrive with time to settle in, watch the light change, and stay for the ceremony. Would you prefer the fresh start of a morning visit, or the sense of closure that the evening prayers bring?'),
+
+    heading('Could a cup of chai become part of the experience?'),
+    paragraph('Must every worthwhile moment of travel involve a major attraction?'),
+    paragraph('With the cafés and places to stop around Assi Ghat, you can easily fit a break into a relaxed visit. It is a social area with a mix of visitors, students and local life.'),
+    paragraph('Choose somewhere that suits your comfort and hygiene standards, order something you like, and then do not rush off to your next destination.'),
+    paragraph('Use that pause to write a few lines about your morning. What did you hear? What surprised you? What would you have remembered if you had not taken any photographs?'),
+    paragraph('Sometimes it is more satisfying to pay attention than to collect another place on the map.'),
+
+    heading('How can you plan a comfortable visit?'),
+    paragraph('Would a little preparation help you have a less structured day?'),
+    paragraph('Keep your plans simple:'),
+    list([
+      'What are you after? Subah-e-Banaras, a river view, a boat ride, or the evening Aarti?',
+      'Check the conditions: weather, river levels, any events and access restrictions.',
+      'Wear practical footwear, and take care on the steps, especially when they are wet.',
+      'Prepare for the weather: carry drinking water and sun protection, or an extra layer for a cool morning.',
+      'Leave room in your schedule. Do not treat the ghat as a quick photo stop.',
+    ]),
+    paragraph('If you are travelling with children, or with anyone who has limited mobility, plan access and seating in advance. Would a shorter, well-timed visit be more enjoyable than trying to do everything?'),
+
+    heading('How can you leave a positive impression?'),
+    paragraph('When you visit a place that is both a public space and a holy space, what does it mean to be considerate?'),
+    paragraph('Ask permission before taking close-up photos of people. Avoid interrupting prayers or yoga sessions, keep pathways clear, and take your litter with you.'),
+    paragraph('If someone offers a service, clarify the price before accepting. If you prefer not to take part, a polite refusal is enough.'),
+    paragraph('Above all, remember that daily life continues around your holiday. Isn’t respecting that life part of truly appreciating the destination?'),
+
+    heading('What might Assi Ghat teach you about slowing down?'),
+    paragraph('Could the best part of your Varanasi visit be the moment you stop trying to fit everything in?'),
+    paragraph('Assi Ghat invites an unhurried approach: arrive early, listen carefully, look across the river, and let the day unfold without demanding that every minute become a highlight.'),
+    paragraph('You might come for the sunrise programme and remember the music. You might plan a boat ride and discover that you prefer sitting on the steps. Or you might simply enjoy having nowhere else to be for a while.'),
+    paragraph('So when you reach Assi Ghat, will you immediately ask what to do next, or will you give yourself permission to stay?'),
+  ],
+}

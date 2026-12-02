@@ -14,7 +14,7 @@ export default function AboutThisService() {
         >
           <h3 className="font-display text-3xl font-bold mb-8">What This Service Actually Is</h3>
           
-          <div className="space-y-6 text-[#C4BDB0] leading-relaxed">
+          <div className="space-y-6 text-[var(--text-secondary)] leading-relaxed">
             <p>
               We are not a travel agency. We do not sell fixed packages at set prices. What we do is plan your Varanasi trip personally — based on who you are, how long you have, and what matters to you.
             </p>

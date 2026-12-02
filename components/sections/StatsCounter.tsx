@@ -41,7 +41,7 @@ export default function StatsCounter() {
           <h2 className="font-display text-4xl md:text-5xl font-bold mb-4">
             <span className="gold-shimmer">Planning Grounded in Reality</span>
           </h2>
-          <p className="text-[#C4BDB0] text-lg">True local insights, not polished marketing claims.</p>
+          <p className="text-[var(--text-secondary)] text-lg">True local insights, not polished marketing claims.</p>
         </motion.div>
 
         <motion.div
@@ -63,7 +63,7 @@ export default function StatsCounter() {
               </div>
 
               {/* Label */}
-              <p className="text-[#C4BDB0] font-semibold">{stat.label}</p>
+              <p className="text-[var(--text-secondary)] font-semibold">{stat.label}</p>
             </motion.div>
           ))}
         </motion.div>
@@ -84,7 +84,7 @@ export default function StatsCounter() {
             ].map((item, i) => (
               <div key={i} className="flex flex-col items-center gap-2">
                 <div className="text-4xl">{item.icon}</div>
-                <p className="text-[#C4BDB0] font-semibold">{item.label}</p>
+                <p className="text-[var(--text-secondary)] font-semibold">{item.label}</p>
               </div>
             ))}
           </div>
